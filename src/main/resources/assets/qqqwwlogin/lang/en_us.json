@@ -1,0 +1,13 @@
+{
+  "itemGroup.qqqwwlogin": "Example Mod Tab",
+  "block.qqqwwlogin.example_block": "Example Block",
+  "item.qqqwwlogin.example_item": "Example Item",
+
+  "qqqwwlogin.configuration.title": "qqqwwlogin Configs",
+  "qqqwwlogin.configuration.section.qqqwwlogin.common.toml": "qqqwwlogin Configs",
+  "qqqwwlogin.configuration.section.qqqwwlogin.common.toml.title": "qqqwwlogin Configs",
+  "qqqwwlogin.configuration.items": "Item List",
+  "qqqwwlogin.configuration.logDirtBlock": "Log Dirt Block",
+  "qqqwwlogin.configuration.magicNumberIntroduction": "Magic Number Text",
+  "qqqwwlogin.configuration.magicNumber": "Magic Number"
+}
